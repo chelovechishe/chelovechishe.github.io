@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chelovechishe — Frontend-разработчик</title>
+  <meta name="description" content="Сайт-визитка Chelovechishe, frontend-разработчика" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent2: #a78bfa;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(56,189,248,.18), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(167,139,250,.18), transparent 40%);
+    }
+
+    .card {
+      width: 100%;
+      max-width: 760px;
+      background: rgba(30, 41, 59, .7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, .2);
+      border-radius: 24px;
+      padding: 48px 40px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, .45);
+      animation: fadeUp .8s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 44px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 24px;
+      box-shadow: 0 8px 30px rgba(56, 189, 248, .35);
+    }
+
+    h1 {
+      font-size: 2.1rem;
+      margin-bottom: 6px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .role {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 24px;
+    }
+
+    .about {
+      color: var(--text);
+      opacity: .9;
+      margin-bottom: 28px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .tag {
+      background: rgba(56, 189, 248, .12);
+      border: 1px solid rgba(56, 189, 248, .3);
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: .85rem;
+      transition: transform .2s ease, background .2s ease;
+    }
+
+    .tag:hover {
+      transform: translateY(-2px);
+      background: rgba(56, 189, 248, .22);
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: .95rem;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: #0f172a;
+    }
+
+    .btn-outline {
+      border: 1px solid rgba(148, 163, 184, .4);
+      color: var(--text);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(56, 189, 248, .25);
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(148, 163, 184, .15);
+      color: var(--muted);
+      font-size: .85rem;
+      text-align: center;
+    }
+
+    @media (max-width: 520px) {
+      .card { padding: 32px 22px; }
+      h1 { font-size: 1.6rem; }
+      .avatar { width: 88px; height: 88px; font-size: 34px; }
+      .links { flex-direction: column; }
+      .btn { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="avatar">C</div>
+
+    <h1>Chelovechishe</h1>
+    <p class="role">Frontend-разработчик · студент</p>
+
+    <p class="about">
+      Привет! Я учусь веб-разработке и собираю проекты на JavaScript.
+      Люблю чистый код, аккуратный дизайн и делать интерфейсы, которыми приятно пользоваться.
+      Сейчас осваиваю React и современные инструменты фронтенда.
+    </p>
+
+    <div class="tags">
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">React</span>
+      <span class="tag">Git</span>
+      <span class="tag">GitHub</span>
+    </div>
+
+    <div class="links">
+      <a class="btn btn-primary" href="https://github.com/Chelovechishe" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-outline" href="mailto:you@example.com">Написать письмо</a>
+      <a class="btn btn-outline" href="https://t.me/Chelovechishe" target="_blank" rel="noopener">Telegram</a>
+    </div>
+
+    <footer>© <span id="year"></span> Chelovechishe · Сделано с ❤️ и вайбкодингом</footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
